@@ -1,0 +1,2 @@
+For the moment, the platform maintains orders from customers who are enrolled in the administration as well as in the vendors panel. They can be tagged as processed orders.
+Registration of vendors is free.
