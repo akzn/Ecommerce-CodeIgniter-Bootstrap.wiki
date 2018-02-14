@@ -1,6 +1,6 @@
 Hello. Api usage is very simple. There is list with available calls:
 
-* http://yourshop.com/api/products/bg/get - returns all products with BG translation
+* http://yourshop.com/api/products/bg/get - returns all products with BG translation. _bg_ between products and get is the abbreviation of language that we want
 
 
 You can get another format from api response when set GET FORMAT - **?format=json/array/csv/html/jsonp/php/serialized/xml**
