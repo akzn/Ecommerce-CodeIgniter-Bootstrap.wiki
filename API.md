@@ -63,4 +63,6 @@ You can get another format from api response when set GET FORMAT - **?format=jso
 
 You can add authentication when in application/config/rest.php set $config['rest_auth'] to **basic/digest/session**
 
+This API is not done in order for any vendor to manage its products, it is with full access to all published products.
+
 Congratulations to https://github.com/chriskacerguis/codeigniter-restserver 👍 
