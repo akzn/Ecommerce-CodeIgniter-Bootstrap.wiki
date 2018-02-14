@@ -5,6 +5,7 @@ Hello. Api usage is very simple. There is list with available calls:
 * http://yourshop.com/api/product/set - Set product. Below you can read how the array should be built
 
 ### set product array built
+
 `Array`
 `(`
     `[translations] => Array`
