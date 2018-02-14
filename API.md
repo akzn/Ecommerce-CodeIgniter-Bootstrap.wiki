@@ -3,6 +3,7 @@ Hello. Api usage is very simple. There is list with available calls:
 * http://yourshop.com/api/products/bg/get - returns all products with BG translation 
 * http://yourshop.com/api/product/bg/2/get - return one product with BG translation and id 2 
 * http://yourshop.com/api/product/set - Set product. Below you can read how the array should be built
+* http://yourshop.com/api/product/11/delete - Delete product with ID - 11. Method must be DELETE.
 
 ### set product array built
 `Array
