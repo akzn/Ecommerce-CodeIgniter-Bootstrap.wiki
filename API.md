@@ -5,9 +5,9 @@ Hello. Api usage is very simple. There is list with available calls:
 * http://yourshop.com/api/product/set - Set product. Below you can read how the array should be built
 
 ### set product array built
-`
-Array
+`Array
 (
+
     [translations] => Array
         (
             [0] => bg
@@ -56,8 +56,8 @@ Array
     [in_slider] => 0
     [position] => 1
     [image] => image.jpg
-)
-`
+)`
+
 You can get another format from api response when set GET FORMAT - **?format=json/array/csv/html/jsonp/php/serialized/xml**
 
 You can add authentication when in application/config/rest.php set $config['rest_auth'] to **basic/digest/session**
